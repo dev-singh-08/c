@@ -1,7 +1,8 @@
 #include <stdio.h>
+
 #include <stdbool.h>
 
-#define MAX 100
+#define MAX 100 
 
 int queue[MAX];
 int front = -1, rear = -1;
